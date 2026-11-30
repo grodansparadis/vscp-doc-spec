@@ -88,11 +88,19 @@ Relative strength.
  | Code | Description  | 
  | :----: | ----------- | 
  | 0    | **Byte count = 2**: Min = 0, Max = 255 <br> **Byte count = 3**: Min = 0, Max = 65535 <br> and so on... | 
- | 1    | db (decibel) | 
- | 2    | dbV (decibel volts) | 
- | 3    | Undefined | 
+ | 1    | dB (decibel, relative level) | 
+ | 2    | dBV (decibel relative to 1 V) | 
+ | 3    | dBm (decibel relative to 1 mW) | 
 
-Units for Level II are the same as for Level I for the first four units.
+### Coding of units (Level II)
+
+Units 0-3 are the same as for Level I. Level II adds
+
+ | Code | Description  | 
+ | :----: | ----------- | 
+ | 4    | dBu (decibel relative to 0.775 V), Level II only | 
+
+dBu and dBV differ by a fixed offset: dBu = dBV + 2.2185 (20·log10(1/0.775)). A Level I node can send dBV (2) and the receiver can show the value as dBu.
 
 
 
@@ -147,6 +155,267 @@ Signal Quality be used to give an indication of the quality of the digital part 
  | 3    | To be defined |
 
 Units for Level II are the same as for Level I for the first four units.
+
+
+
+----
+
+
+## Type=7 (0x07) - General counter value :id=type7
+
+```
+VSCP_TYPE_DATA_GENERAL_COUNTER
+```
+General counter value. First data byte defines format. 
+
+ | Data byte | Description                         | 
+ | :---------: | -----------                         | 
+ | 0         | Data coding.                        | 
+ | 1-7       | Data with format defined by byte 0. | 
+
+
+
+
+----
+
+
+## Type=8 (0x08) - Parts per x :id=type8
+
+```
+VSCP_TYPE_DATA_PARTS_PER_X
+```
+Parts per x. Amount or usage of some resource. 
+
+ | Data byte | Description  | 
+ | :---------: | -----------  | 
+ | 0         | Data coding  | 
+ | 1-7 | data as of coding |
+
+
+
+
+----
+
+
+## Type=9 (0x09) - State :id=type9
+
+```
+VSCP_TYPE_DATA_STATE
+```
+A numerical discrete state. 
+
+ | Data byte | Description  | 
+ | :---------: | -----------  | 
+ | 0         | Data coding  | 
+ | 1-7 | data as of coding |
+
+
+
+
+----
+
+
+## Type=11 (0x0B) - PID-P :id=type11
+
+```
+VSCP_TYPE_DATA_PID_P
+```
+The P (proportional) part of a PID controller output. First data byte defines format.
+
+The value is the proportional term Kp·e(t), that is the current error e(t) (setpoint minus process value) multiplied by the proportional gain Kp. It is the term's current contribution to the controller output, not the gain itself, and is typically sent periodically to monitor or tune a control loop. The sum of the P, I and D terms is the controller output. The value has the same unit as the controller output and the unit should be set to zero.
+
+The sensor index identifies the control loop when a node has more than one PID controller. Use the same sensor index for the [PID-I](./class1.data.md#type12) and [PID-D](./class1.data.md#type13) events of the same loop. The gain Kp itself is sent with [PID-Kp](./class1.data.md#type15).
+
+ | Data byte | Description                         | 
+ | :---------: | -----------                       | 
+ | 0         | Data coding.                        | 
+ | 1-7       | Data with format defined by byte 0. | 
+
+
+
+----
+
+
+## Type=12 (0x0C) - PID-I :id=type12
+
+```
+VSCP_TYPE_DATA_PID_I
+```
+The I (integral) part of a PID controller output. First data byte defines format.
+
+The value is the integral term Ki·∫e(t)dt, that is the accumulated error over time multiplied by the integral gain Ki. It is the term's current contribution to the controller output, not the gain itself, and is typically sent periodically to monitor or tune a control loop. The sum of the P, I and D terms is the controller output. The value has the same unit as the controller output and the unit should be set to zero.
+
+The sensor index identifies the control loop when a node has more than one PID controller. Use the same sensor index for the [PID-P](./class1.data.md#type11) and [PID-D](./class1.data.md#type13) events of the same loop. The gain Ki itself is sent with [PID-Ki](./class1.data.md#type16).
+
+ | Data byte | Description                         | 
+ | :---------: | -----------                       | 
+ | 0         | Data coding.                        | 
+ | 1-7       | Data with format defined by byte 0. | 
+
+
+
+----
+
+
+## Type=13 (0x0D) - PID-D :id=type13
+
+```
+VSCP_TYPE_DATA_PID_D
+```
+The D (derivative) part of a PID controller output. First data byte defines format.
+
+The value is the derivative term Kd·de(t)/dt, that is the rate of change of the error multiplied by the derivative gain Kd. It is the term's current contribution to the controller output, not the gain itself, and is typically sent periodically to monitor or tune a control loop. The sum of the P, I and D terms is the controller output. The value has the same unit as the controller output and the unit should be set to zero.
+
+The sensor index identifies the control loop when a node has more than one PID controller. Use the same sensor index for the [PID-P](./class1.data.md#type11) and [PID-I](./class1.data.md#type12) events of the same loop. The gain Kd itself is sent with [PID-Kd](./class1.data.md#type17).
+
+ | Data byte | Description                         | 
+ | :---------: | -----------                       | 
+ | 0         | Data coding.                        | 
+ | 1-7       | Data with format defined by byte 0. | 
+
+
+
+----
+
+
+## Type=14 (0x0E) - Reserved :id=type14
+
+```
+VSCP_TYPE_DATA_RESERVED14
+```
+Reserved
+
+
+
+----
+
+
+## Type=15 (0x0F) - PID-Kp :id=type15
+
+```
+VSCP_TYPE_DATA_PID_KP
+```
+The proportional gain Kp of a PID controller. First data byte defines format.
+
+The value is the tuning parameter Kp that the current error e(t) (setpoint minus process value) is multiplied by to give the [PID-P](./class1.data.md#type11) term (P = Kp·e(t)). It is the configured gain of the controller, not the term's current value, and is typically sent when a node reports its controller settings, at start up or when the gain is changed. The gain has no fixed unit (it depends on the units of the error and the controller output) and the unit should be set to zero.
+
+The sensor index identifies the control loop when a node has more than one PID controller. Use the same sensor index as for the [PID-Ki](./class1.data.md#type16), [PID-Kd](./class1.data.md#type17) and PID-P/I/D term events of the same loop.
+
+ | Data byte | Description                         | 
+ | :---------: | -----------                       | 
+ | 0         | Data coding.                        | 
+ | 1-7       | Data with format defined by byte 0. | 
+
+
+
+----
+
+
+## Type=16 (0x10) - PID-Ki :id=type16
+
+```
+VSCP_TYPE_DATA_PID_KI
+```
+The integral gain Ki of a PID controller. First data byte defines format.
+
+The value is the tuning parameter Ki that the accumulated error ∫e(t)dt is multiplied by to give the [PID-I](./class1.data.md#type12) term (I = Ki·∫e(t)dt). It is the configured gain of the controller, not the term's current value, and is typically sent when a node reports its controller settings, at start up or when the gain is changed. The gain has no fixed unit (it depends on the units of the error and the controller output) and the unit should be set to zero.
+
+The sensor index identifies the control loop when a node has more than one PID controller. Use the same sensor index as for the [PID-Kp](./class1.data.md#type15), [PID-Kd](./class1.data.md#type17) and PID-P/I/D term events of the same loop.
+
+ | Data byte | Description                         | 
+ | :---------: | -----------                       | 
+ | 0         | Data coding.                        | 
+ | 1-7       | Data with format defined by byte 0. | 
+
+
+
+----
+
+
+## Type=17 (0x11) - PID-Kd :id=type17
+
+```
+VSCP_TYPE_DATA_PID_KD
+```
+The derivative gain Kd of a PID controller. First data byte defines format.
+
+The value is the tuning parameter Kd that the rate of change of the error de(t)/dt is multiplied by to give the [PID-D](./class1.data.md#type13) term (D = Kd·de(t)/dt). It is the configured gain of the controller, not the term's current value, and is typically sent when a node reports its controller settings, at start up or when the gain is changed. The gain has no fixed unit (it depends on the units of the error and the controller output) and the unit should be set to zero.
+
+The sensor index identifies the control loop when a node has more than one PID controller. Use the same sensor index as for the [PID-Kp](./class1.data.md#type15), [PID-Ki](./class1.data.md#type16) and PID-P/I/D term events of the same loop.
+
+ | Data byte | Description                         | 
+ | :---------: | -----------                       | 
+ | 0         | Data coding.                        | 
+ | 1-7       | Data with format defined by byte 0. | 
+
+
+
+----
+
+
+## Type=18 (0x12) - PID-Setpoint :id=type18
+
+```
+VSCP_TYPE_DATA_PID_SETPOINT
+```
+The setpoint of a PID controller. First data byte defines format.
+
+The value is the setpoint r(t), the value the controller tries to bring the process value to. It is typically sent when the setpoint is changed and periodically when monitoring a control loop.
+
+The value has the unit of the controlled process value (for example °C for a temperature loop); as for the other PID events the unit should be set to zero. The value can be given in the unit of the process value in a [CLASS1.MEASUREMENT](./class1.measurement.md) event when the unit needs to be stated.
+
+The sensor index identifies the control loop when a node has more than one PID controller. Use the same sensor index as for the other PID events of the same loop ([PID-Setpoint](./class1.data.md#type18), [PID-Process value](./class1.data.md#type19), [PID-Error](./class1.data.md#type20), the terms [PID-P](./class1.data.md#type11), [PID-I](./class1.data.md#type12), [PID-D](./class1.data.md#type13) and the gains [PID-Kp](./class1.data.md#type15), [PID-Ki](./class1.data.md#type16), [PID-Kd](./class1.data.md#type17)).
+
+ | Data byte | Description                         | 
+ | :---------: | -----------                       | 
+ | 0         | Data coding.                        | 
+ | 1-7       | Data with format defined by byte 0. | 
+
+
+
+----
+
+
+## Type=19 (0x13) - PID-Process value :id=type19
+
+```
+VSCP_TYPE_DATA_PID_PROCESS_VALUE
+```
+The process value of a PID controller. First data byte defines format.
+
+The value is the process value y(t) (also called the measured or controlled variable), the value the controller reads from the process and compares with the setpoint. It is typically sent periodically when monitoring a control loop.
+
+The value has the unit of the controlled process value (for example °C for a temperature loop); as for the other PID events the unit should be set to zero. The value can be given in the unit of the process value in a [CLASS1.MEASUREMENT](./class1.measurement.md) event when the unit needs to be stated.
+
+The sensor index identifies the control loop when a node has more than one PID controller. Use the same sensor index as for the other PID events of the same loop ([PID-Setpoint](./class1.data.md#type18), [PID-Process value](./class1.data.md#type19), [PID-Error](./class1.data.md#type20), the terms [PID-P](./class1.data.md#type11), [PID-I](./class1.data.md#type12), [PID-D](./class1.data.md#type13) and the gains [PID-Kp](./class1.data.md#type15), [PID-Ki](./class1.data.md#type16), [PID-Kd](./class1.data.md#type17)).
+
+ | Data byte | Description                         | 
+ | :---------: | -----------                       | 
+ | 0         | Data coding.                        | 
+ | 1-7       | Data with format defined by byte 0. | 
+
+
+
+----
+
+
+## Type=20 (0x14) - PID-Error :id=type20
+
+```
+VSCP_TYPE_DATA_PID_ERROR
+```
+The error of a PID controller. First data byte defines format.
+
+The value is the error e(t) = setpoint − process value, the input to the P, I and D terms (see [PID-P](./class1.data.md#type11)). A positive error means the process value is below the setpoint. It is typically sent periodically when monitoring or tuning a control loop.
+
+The value has the unit of the controlled process value (for example °C for a temperature loop); as for the other PID events the unit should be set to zero. The value can be given in the unit of the process value in a [CLASS1.MEASUREMENT](./class1.measurement.md) event when the unit needs to be stated.
+
+The sensor index identifies the control loop when a node has more than one PID controller. Use the same sensor index as for the other PID events of the same loop ([PID-Setpoint](./class1.data.md#type18), [PID-Process value](./class1.data.md#type19), [PID-Error](./class1.data.md#type20), the terms [PID-P](./class1.data.md#type11), [PID-I](./class1.data.md#type12), [PID-D](./class1.data.md#type13) and the gains [PID-Kp](./class1.data.md#type15), [PID-Ki](./class1.data.md#type16), [PID-Kd](./class1.data.md#type17)).
+
+ | Data byte | Description                         | 
+ | :---------: | -----------                       | 
+ | 0         | Data coding.                        | 
+ | 1-7       | Data with format defined by byte 0. | 
 
 
 

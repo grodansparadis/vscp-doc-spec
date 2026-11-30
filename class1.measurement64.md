@@ -169,7 +169,8 @@ This is a measurement of luminous intensity.
 VSCP_TYPE_MEASUREMENT_FREQUENCY
 ```
 
-**Default unit:** Hertz.
+**Default unit:** Hertz.  
+**Opt. unit:** rpm (revolutions per minute) (3)
 
 This is a measurement of regular events during a second. 
 
@@ -186,7 +187,7 @@ This is a measurement of regular events during a second.
 VSCP_TYPE_MEASUREMENT_RADIOACTIVITY
 ```
 **Default unit:** becquerel.
-**Optional unit:** curie (1)
+**Optional unit:** curie (1), rutherford (2)
 
 This is a measurement of rates of things, which happen randomly, or are unpredictable. 
 
@@ -219,7 +220,7 @@ This is a measurement of force.
 VSCP_TYPE_MEASUREMENT_PRESSURE
 ```
 **Default unit:** pascal.  
-**Opt. unit:** bar (1), psi (2)
+**Opt. unit:** bar (1), psi (2), atm (standard atmosphere) (3), torr (4, Level II only), at (technical atmosphere) (5, Level II only), cmH2O (centimetre of water) (6, Level II only)
 
 This is a measurement of pressure. 
 
@@ -350,7 +351,7 @@ This is a measurement of electrical conductance.
 ```
 VSCP_TYPE_MEASUREMENT_MAGNETIC_FIELD_STRENGTH
 ```
-**Default unit:** amperes per meter (H).  
+**Default unit:** ampere per metre (A/m).  
 **Optional units:** Oersted (Oe) (1)
 
 This is a measurement of magnetic field strength. 
@@ -383,9 +384,9 @@ This is a measurement of magnetic flux.
 ```
 VSCP_TYPE_MEASUREMENT_MAGNETIC_FLUX_DENSITY
 ```
-**Default unit:** tesla (B).
+**Default unit:** tesla (T).
 
-**Optional unit:** Gauss (1)
+**Optional unit:** gauss (G) (1)
 
 This is a measurement of flux density or field strength for magnetic fields (also called the magnetic induction). 
 
@@ -464,7 +465,7 @@ This is a measurement of a radiation dose (Absorbed dose of ionizing radiation).
 ## Type=27 (0x1B) - Catalytic activity :id=type27
 
 ```
-VSCP_TYPE_MEASUREMENT_CATALYTIC_ACITIVITY
+VSCP_TYPE_MEASUREMENT_CATALYTIC_ACTIVITY
 ```
 **Default unit:** katal (kat).
 
@@ -483,7 +484,7 @@ This is a measurement of catalytic activity used in biochemistry.
 VSCP_TYPE_MEASUREMENT_VOLUME
 ```
 **Default unit:** cubic meter (m³)   
-**Opt. unit:** Liter (dm³) (1), millilitre (cm³) (2) , decilitre (100 cm³) (3), centilitre (10 cm³) (4) where unit 4 is only available for Level II measurement events where units can hold this value.
+**Opt. unit:** Liter (dm³) (1), millilitre (cm³) (2) , decilitre (100 cm³) (3), centilitre (10 cm³) (4, Level II only)
 
 This is a measurement of volume. 
 
@@ -535,7 +536,7 @@ This is a measurement of an angle or a direction or similar.
 VSCP_TYPE_MEASUREMENT_POSITION
 ```
 **Default unit:** Longitude.  
-**Opt. unit:** Latitude.
+**Opt. unit:** Latitude (1).
 
 This is a (decimal) measurement of a position as of WGS 84. Normally given as a floating point value. See [./class1.gps.md](CLASS1.GPS) for a better candidate to use for position data.
 
@@ -552,8 +553,9 @@ This is a (decimal) measurement of a position as of WGS 84. Normally given as a 
 VSCP_TYPE_MEASUREMENT_SPEED
 ```
 **Default unit:** Meters per second.   
-**Optional unit:** Kilometers per hour (1) 
-**Optional unit:** Miles per hour (2)
+**Optional unit:** Kilometers per hour (1)  
+**Optional unit:** Miles per hour (2)  
+**Optional unit:** Knot (kt) (3)
 
 This is a measurement of a speed. 
 
@@ -618,7 +620,7 @@ This is a measurement of relative moistness (Humidity).
 VSCP_TYPE_MEASUREMENT_FLOW
 ```
 **Default unit:** Cubic meters/second.   
-**Opt Unit:** Liters/Second.
+**Opt. unit:** Liters/Second (1).
 
 This is a measurement of flow. 
 
@@ -678,14 +680,14 @@ This is a measurement of dynamic viscosity.
 ----
 
 
-## Type=40 (0x28) - Sound impedance :id=type40
+## Type=40 (0x28) - Specific acoustic impedance :id=type40
 
 ```
 VSCP_TYPE_MEASUREMENT_SOUND_IMPEDANCE
 ```
 **Default unit:** rayl (Pa·s/m)
 
-This is a measurement of sound impedance. 
+This is a measurement of specific acoustic impedance (sound pressure divided by particle velocity). 
 
  
 
@@ -764,7 +766,9 @@ This is a measurement of luminance.
 VSCP_TYPE_MEASUREMENT_CHEMICAL_CONCENTRATION_MOLAR
 ```
 **Default unit:** mol/m3.
-**Opt. unit:** ppm (1), percent (2) 
+**Opt. unit:** mol/L (1), ppm (2), percent (3)
+
+ppm and percent can not be converted to mol/m3 without knowing the substance.
 
 This is a measurement of chemical mol/ppm/percent concentration. 
 
@@ -783,6 +787,8 @@ VSCP_TYPE_MEASUREMENT_CHEMICAL_CONCENTRATION_MASS
 **Default unit:** kg/m3.
 
 This is a measurement of chemical mass concentration. 
+
+
 
 
 ----
@@ -938,7 +944,7 @@ Power emitted from or striking onto a surface or area.
 VSCP_TYPE_MEASUREMENT_SPECTRAL_RADIANCE
 ```
 **Default unit:** watt per steradian per square metre per nm (W·sr-1·m-2·nm-1)    
-**Opt. unit:** watt per steradian per meter3 (W·sr-1·m-3) (1), watt per steradian per square metre per hertz (W·sr-1·m-3) (2)
+**Opt. unit:** watt per steradian per square metre per metre (W·sr-1·m-2·m-1) (1), watt per steradian per square metre per hertz (W·sr-1·m-2·Hz-1) (2)
 
 Radiance of a surface per unit frequency or wavelength.
 
@@ -955,7 +961,7 @@ Radiance of a surface per unit frequency or wavelength.
 VSCP_TYPE_MEASUREMENT_SPECTRAL_IRRADIANCE
 ```
 **Default unit:** watt per square metre per nm (W·m-2·nm-1)   
-**Opt. unit:** watt per metre3 (W·m-3) (1), watt per square metre per hertz (W·m-2·Hz-1) (2)
+**Opt. unit:** watt per square metre per metre (W·m-2·m-1) (1), watt per square metre per hertz (W·m-2·Hz-1) (2)
 
 Irradiance of a surface per unit frequency or wavelength.
 
@@ -1016,7 +1022,7 @@ Sound level expressed in decibel. This event is supplied for convenience.
 ## Type=61 (0x3D) - Radiation dose (equivalent) :id=type61
 
 ```
-VSCP_TYPE_MEASUREMENT_DOSE_EQVIVALENT
+VSCP_TYPE_MEASUREMENT_DOSE_EQUIVALENT
 ```
 **Default unit:** sievert (Sv).
 
@@ -1069,7 +1075,8 @@ Power factor (PF) is the ratio of working power, measured in kilowatts (kW), to 
 ```
 VSCP_TYPE_MEASUREMENT_REACTIVE_POWER
 ```
-**Default unit:** VAr
+**Default unit:** VAr  
+**Opt. unit:** kVAr (1), MVAr (2)
 
 In electric power transmission and distribution, volt-ampere reactive (VAr) is a unit of measurement of reactive power. Reactive power exists in an AC circuit when the current and voltage are not in phase. The term var was proposed by the Romanian electrical engineer Constantin Budeanu and introduced in 1930 by the IEC in Stockholm, which has adopted it as the unit for reactive power. Special instruments called varmeters are available to measure the reactive power in a circuit. The unit "var" is allowed by the International System of Units (SI) even though the unit var is representative of a form of power. SI allows one to specify units to indicate common sense physical considerations. Per EU directive 80/181/EEC (the "metric directive"), the correct symbol is lower-case "var", although the spellings "Var" and "VAr" are commonly seen, and "VAR" is widely used throughout the power industry.
 
@@ -1085,9 +1092,12 @@ Definition from Wikipedia
 ```
 VSCP_TYPE_MEASUREMENT_REACTIVE_ENERGY
 ```
-**Default unit:** kVArh
+**Default unit:** kVArh  
+**Opt. unit:** MVArh (1), VArh (2)
 
 Reactive Energy is the electrical Energy produced, flowing or supplied by an electric circuit during a time interval, measured in units of kVArh or standard multiples thereof.
+
+The default unit is kVArh rather than the base unit VArh for historical reasons; VArh is available as unit 2.
 
 
 

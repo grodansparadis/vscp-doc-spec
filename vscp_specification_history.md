@@ -2,6 +2,10 @@
 
  | Date       | By   | Description |
  | ---------- | ---- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 2026-11-30 | AKHE | CLASS1.MEASUREMENT units corrected and completed: knot (speed, unit 3), VArh (reactive energy, unit 2), rayl for type 40 (renamed Specific acoustic impedance, was Sound impedance), spectral radiance/irradiance (types 56/57) units per nm, per m and per Hz, unit names and symbols (volt, newton per meter, gauss G, Gy, Sv, Hz, A/m, T). Units 4 and higher are marked Level II only. |
+| 2026-11-30 | AKHE | Misspelled tokens fixed: VSCP_TYPE_MEASUREMENT_CATALYTIC_ACTIVITY, VSCP_TYPE_MEASUREMENT_DOSE_EQUIVALENT, VSCP_TYPE_WEATHER_ARMAGEDDON and VSCP_TYPE_CONFIGURATION_RELOAD_ACK. The old misspelled tokens are still defined as alternative tokens with the same values. |
+| 2026-11-30 | AKHE | CLASS1.DATA: PID events added (PID-P/I/D terms 11-13, gains PID-Kp/Ki/Kd 15-17, setpoint, process value and error 18-20). Relative strength (type 4) has the new units dBm (3) and dBu (4, Level II only). |
+| 2026-11-30 | AKHE | Level I/Level II measurement mapping: CLASS1.MEASUREMENT=14 links to CLASS1.MEASUREMENTX4 (was X3). CLASS2.MEASUREMENT_STR/FLOAT: types >= 1280 (was 1270) are Level II only. CLASS2.TIMED_WEATHER_FORECAST (1080) added. |
 | 2026-11-22 | AKHE | Register abstraction model: remote variable type time is three bytes (hh mm ss), not four. Date is four bytes with a 16-bit year (issue grodansparadis/vscp#331). |
 | 2026-10-23 | AKHE | HMAC use in binary frames clearified |
 | 2026-10-16 | AKHE | Prefix and HMAC-SHA256 added to VSCP binary protocol. |

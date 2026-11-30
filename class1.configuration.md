@@ -214,7 +214,7 @@ CLASS1.CONFIGURATION, VSCP_TYPE_CONFIGURATION_RELOAD_NACK should be sent by the 
 
 ## Type=11 (0x0B) - Reload configuration acknowledge :id=type11
 ```
-VSCP_TYPE_CONFIGURATION_REALOD_ACK
+VSCP_TYPE_CONFIGURATION_RELOAD_ACK
 ```
 This event should be sent by the node after reloading a new configuration to acknowledge a successful reload of configuration data. The configuration id for the successfully reloaded configuration should be given in byte 0 and 1.
 

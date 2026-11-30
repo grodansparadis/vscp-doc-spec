@@ -1403,7 +1403,7 @@ Part of the VSCP boot-loader functionality. This is the negative response after 
 ## Type=50 (0x32) - Start Block ACK. :id=type50
 
 ```
-VSCP_TYPE_PROTOCOL_START_BLOCK_ACK 
+VSCP_TYPE_PROTOCOL_START_BLOCK_ACK
 ```
 **Not mandatory** Only needed if a VSCP boot loader algorithm is used.
 
@@ -1435,7 +1435,7 @@ It is sent by the node as a validation that it can't handle the block data trans
 ## Type=52 (0x34) - Block Data Chunk ACK. :id=type52
 
 ```
-VSCP_TYPE_PROTOCOL_BLOCK_CHUNK_ACK 
+VSCP_TYPE_PROTOCOL_BLOCK_CHUNK_ACK
 ```
 **Not mandatory** Only needed if a VSCP boot loader algorithm is used.
 

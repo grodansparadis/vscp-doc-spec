@@ -923,7 +923,7 @@ Warning level 5. This is the highest warning level.
 ## Type=51 (0x33) - Armageddon :id=type51
 
 ```
-VSCP_TYPE_WEATHER_ARMAGEDON
+VSCP_TYPE_WEATHER_ARMAGEDDON
 ```
 The final warning level not seen by humans.
 

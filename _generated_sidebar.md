@@ -108,6 +108,7 @@
  * [CLASS2.SECURITY = 1034 (0x40a)](./class2.security.md)
  * [CLASS2.MEASUREMENT_STR = 1040 (0x410)](./class2.measurement_str.md)
  * [CLASS2.MEASUREMENT_FLOAT = 1060 (0x424)](./class2.measurement_float.md)
+ * [CLASS2.TIMED_WEATHER_FORECAST = 1080 (0x438)](./class2.timed_weather_forecast.md)
  * [CLASS2.VSCPD = 65535 (0xffff)](./class2.vscpd.md)
     
  
