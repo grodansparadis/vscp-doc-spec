@@ -4,7 +4,7 @@
 ![VSCP logo](./images/logo_100.png)
 
 **Specification version:** ${/var/document-version} - ${/var/creation-time}
-[HISTORY](./vscp_specification_history.md)
+[HISTORY](./README_CHANGES.md)
 
 Specification is [here](https://docs.vscp.org) 
 

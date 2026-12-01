@@ -1,7 +1,7 @@
 * Introduction
   * [About this document](./README.md)
   * [VSCP - what is it?](./introduction.md)
-  * [Specification history](vscp_specification_history.md)
+  * [Specification history](README_CHANGES.md)
 
 * Essential VSCP Parts
   * [The VSCP Protocol](./vscp_protocol.md)
