@@ -46,6 +46,12 @@ This is a discrete value typical for a count. There is no unit for this measurem
 
 
 
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | Count | Count. |  | value | value | 
+
 
 ----
 
@@ -55,11 +61,16 @@ This is a discrete value typical for a count. There is no unit for this measurem
 ```
 VSCP_TYPE_MEASUREMENT_LENGTH
 ```
-**Default unit:** Meter. 
 
 This is a measurement of a length or a distance.
 
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | Meter | Meter. | m | value | value | 
 
 
 ----
@@ -70,12 +81,17 @@ This is a measurement of a length or a distance.
 ```
 VSCP_TYPE_MEASUREMENT_MASS
 ```
-**Default unit:** Kilogram.
 
 This is a measurement of a mass. 
 
  
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | Kilogram | Kilogram. | kg | value | value | 
 
 
 ----
@@ -88,11 +104,15 @@ VSCP_TYPE_MEASUREMENT_TIME
 ```
 A time measurement.
 
-**Default unit:** Seconds.  
-**Opt. unit:** (1) Milliseconds. Absolute: (2) y-y-m-d-h-m-s (binary). String: (3) "HHMMSS". 
 
- 
+### Units
 
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | Seconds | Time in seconds. | s | value | value | 
+ | 1 | Milliseconds | Time in milliseconds. | ms | value/1000 | value*1000 | 
+ | 2 | yymdhms | Date. |  | value | value | 
+ | 3 | HHMMSS | Time. |  | value | value | 
 
 
 ----
@@ -103,12 +123,17 @@ A time measurement.
 ```
 VSCP_TYPE_MEASUREMENT_ELECTRIC_CURRENT
 ```
-**Default unit:** Ampere.
 
 This is a measurement of an electric current. 
 
  
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | Ampere | Ampere | A | value | value | 
 
 
 ----
@@ -119,13 +144,19 @@ This is a measurement of an electric current.
 ```
 VSCP_TYPE_MEASUREMENT_TEMPERATURE
 ```
-**Default unit:** Kelvin.  
-**Opt. unit:** Degree Celsius (1), Fahrenheit (2)
 
 This is a measurement of a temperature. 
 
 
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | Kelvin | Degrees Kelvin | K | value | value | 
+ | 1 | Celsius | Degrees Celsius | °C | value + 273.15 | value - 273.15 | 
+ | 2 | Fahrenheit | Degrees Fahrenheit | °F | (value + 459.67) * 5/9 | value * 9/5 - 459.67 | 
 
 
 ----
@@ -136,12 +167,17 @@ This is a measurement of a temperature.
 ```
 VSCP_TYPE_MEASUREMENT_AMOUNT_OF_SUBSTANCE
 ```
-**Default unit:** Mole.
 
 This is a measurement of an amount of a substance. 
 
  
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | mole | Amount of substance in mole | mol | value | value | 
 
 
 ----
@@ -152,12 +188,17 @@ This is a measurement of an amount of a substance.
 ```
 VSCP_TYPE_MEASUREMENT_INTENSITY_OF_LIGHT
 ```
-**Default unit:** Candela.
 
 This is a measurement of luminous intensity. 
 
 
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | candela | Candela | cd | value | value | 
 
 
 ----
@@ -169,13 +210,18 @@ This is a measurement of luminous intensity.
 VSCP_TYPE_MEASUREMENT_FREQUENCY
 ```
 
-**Default unit:** Hertz.  
-**Opt. unit:** rpm (revolutions per minute) (3)
 
 This is a measurement of regular events during a second. 
 
  
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | hertz | Hertz | Hz | value | value | 
+ | 3 | rpm | Revolutions per minute | rpm | value/60 | value*60 | 
 
 
 ----
@@ -186,13 +232,19 @@ This is a measurement of regular events during a second.
 ```
 VSCP_TYPE_MEASUREMENT_RADIOACTIVITY
 ```
-**Default unit:** becquerel.
-**Optional unit:** curie (1), rutherford (2)
 
 This is a measurement of rates of things, which happen randomly, or are unpredictable. 
 
 
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | becquerel | Becquerel | Bq | value | value | 
+ | 1 | curie | Curie | Ci | value*3.7e10 | value/3.7e10 | 
+ | 2 | rutherford | Rutherford | Rd | value*1e6 | value/1e6 | 
 
 
 ----
@@ -203,12 +255,17 @@ This is a measurement of rates of things, which happen randomly, or are unpredic
 ```
 VSCP_TYPE_MEASUREMENT_FORCE
 ```
-**Default unit:** newton.
 
 This is a measurement of force. 
 
  
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | newton | Newton | N | value | value | 
 
 
 ----
@@ -219,13 +276,23 @@ This is a measurement of force.
 ```
 VSCP_TYPE_MEASUREMENT_PRESSURE
 ```
-**Default unit:** pascal.  
-**Opt. unit:** bar (1), psi (2), atm (standard atmosphere) (3), torr (4, Level II only), at (technical atmosphere) (5, Level II only), cmH2O (centimetre of water) (6, Level II only)
 
 This is a measurement of pressure. 
 
   
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | pascal | Pascal | Pa | value | value | 
+ | 1 | bar | Bar | bar | value*1e5 | value/1e5 | 
+ | 2 | psi | Psi | psi | value*6894.757293168 | value/6894.757293168 | 
+ | 3 | atm | Standard atmosphere | atm | value*101325 | value/101325 | 
+ | 4 | torr (Only available in Level II) | Torr | torr | value*133.322368421 | value/133.322368421 | 
+ | 5 | at (Only available in Level II) | Technical atmosphere | at | value*98066.5 | value/98066.5 | 
+ | 6 | cmH2O (Only available in Level II) | Centimeters of water column | cmH2O | value*98.0665 | value/98.0665 | 
 
 
 ----
@@ -236,15 +303,20 @@ This is a measurement of pressure.
 ```
 VSCP_TYPE_MEASUREMENT_ENERGY
 ```
-**Default unit:** Joule.  
-**Optional unit:** kWh (1)
-**Optional unit:** Wh (2)
-**Optional unit:** eV (electron volts) (3)
 
 This is a measurement of energy. 
 
  
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | joule | Joule | J | value | value | 
+ | 1 | kwh | Kilowatt-hour | kWh | value*3600000 | value/3600000 | 
+ | 2 | wh | watt-hour | Wh | value*3600 | value/3600 | 
+ | 3 | eV | electron Volt | eV | value*1.602176634e-19 | value/1.602176634e-19 | 
 
 
 ----
@@ -255,13 +327,18 @@ This is a measurement of energy.
 ```
 VSCP_TYPE_MEASUREMENT_POWER
 ```
-**Default unit:** watt.  
-**Optional unit:** Horse power Metric (1).
-**Optional unit:** Horse power Imperial (2).
 
 This is a measurement of power. 
 
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | watt | Watt | W | value | value | 
+ | 1 | Horsepower Metric | Horsepower Metric | cv | value*735.49875 | value/735.49875 | 
+ | 2 | Horsepower Imperial | Horsepower Imperial | hp | value*745.69987158227 | value/745.69987158227 | 
 
 
 ----
@@ -272,12 +349,17 @@ This is a measurement of power.
 ```
 VSCP_TYPE_MEASUREMENT_ELECTRICAL_CHARGE
 ```
-**Default unit:** coulomb.
 
 This is a measurement electrical charge. 
 
 
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | coulomb | Coulomb | C | value | value | 
 
 
 ----
@@ -288,12 +370,17 @@ This is a measurement electrical charge.
 ```
 VSCP_TYPE_MEASUREMENT_ELECTRICAL_POTENTIAL
 ```
-**Default unit:** volt.
 
 This is a measurement of electrical potential. 
 
   
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | volt | Volt | V | value | value | 
 
 
 ----
@@ -304,12 +391,17 @@ This is a measurement of electrical potential.
 ```
 VSCP_TYPE_MEASUREMENT_ELECTRICAL_CAPACITANCE
 ```
-**Default unit:** farad (F).
 
 This is a measurement of electric capacitance.
 
  
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | farad | Farad | F | value | value | 
 
 
 ----
@@ -320,11 +412,16 @@ This is a measurement of electric capacitance.
 ```
 VSCP_TYPE_MEASUREMENT_ELECTRICAL_RESISTANCE
 ```
-**Default unit:** ohm (Ω).
 
 This is a measurement of resistance. 
 
  
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | ohm | Ohm | Ω | value | value | 
 
 
 ----
@@ -335,12 +432,17 @@ This is a measurement of resistance.
 ```
 VSCP_TYPE_MEASUREMENT_ELECTRICAL_CONDUCTANCE
 ```
-**Default unit:** siemens.
 
 This is a measurement of electrical conductance. 
 
   
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | siemens | Siemens | S | value | value | 
 
 
 ----
@@ -351,13 +453,18 @@ This is a measurement of electrical conductance.
 ```
 VSCP_TYPE_MEASUREMENT_MAGNETIC_FIELD_STRENGTH
 ```
-**Default unit:** ampere per metre (A/m).  
-**Optional units:** Oersted (Oe) (1)
 
 This is a measurement of magnetic field strength. 
 
 
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | ampere per meter | Ampere per meter | A/m | value | value | 
+ | 1 | Oersted | Oersted | oe | value*1000/(4*3.141592653589793) | value*4*3.141592653589793/1000 | 
 
 
 ----
@@ -368,12 +475,17 @@ This is a measurement of magnetic field strength.
 ```
 VSCP_TYPE_MEASUREMENT_MAGNETIC_FLUX
 ```
-**Default unit:** weber (Wb).
 
 This is a measurement of magnetic flux. 
 
  
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | weber | Weber (B) | Wb | value | value | 
 
 
 ----
@@ -384,14 +496,19 @@ This is a measurement of magnetic flux.
 ```
 VSCP_TYPE_MEASUREMENT_MAGNETIC_FLUX_DENSITY
 ```
-**Default unit:** tesla (T).
 
-**Optional unit:** gauss (G) (1)
 
 This is a measurement of flux density or field strength for magnetic fields (also called the magnetic induction). 
 
  
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | tesla | Tesla (B) | T | value | value | 
+ | 1 | gauss | Gauss | G | value*1e-4 | value*1e4 | 
 
 
 ----
@@ -402,12 +519,17 @@ This is a measurement of flux density or field strength for magnetic fields (als
 ```
 VSCP_TYPE_MEASUREMENT_INDUCTANCE
 ```
-**Default unit:** henry (H).
 
 This is a measurement of inductance. 
 
  
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | henry | Henry | H | value | value | 
 
 
 ----
@@ -418,12 +540,17 @@ This is a measurement of inductance.
 ```
 VSCP_TYPE_MEASUREMENT_FLUX_OF_LIGHT
 ```
-**Default unit:** Lumen (lm= cd * sr)
 
 This is a measurement of luminous Flux. 
 
 
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | lumen | Lumen | lm | value | value | 
 
 
 ----
@@ -434,12 +561,17 @@ This is a measurement of luminous Flux.
 ```
 VSCP_TYPE_MEASUREMENT_ILLUMINANCE
 ```
-**Default unit:** lux (lx) ( lx = lm / m² )
 
 This is used to express both Illuminance (incidence of light) and Luminous Emittance (emission of light). 
 
 
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | lux | Lux | lx | value | value | 
 
 
 ----
@@ -450,13 +582,18 @@ This is used to express both Illuminance (incidence of light) and Luminous Emitt
 ```
 VSCP_TYPE_MEASUREMENT_RADIATION_DOSE_ABSORBED
 ```
-**Default unit:** gray (Gy).   
 
 
 This is a measurement of a radiation dose (Absorbed dose of ionizing radiation). 
 
  
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | gray | Gray | Gy | value | value | 
 
 
 ----
@@ -467,12 +604,17 @@ This is a measurement of a radiation dose (Absorbed dose of ionizing radiation).
 ```
 VSCP_TYPE_MEASUREMENT_CATALYTIC_ACTIVITY
 ```
-**Default unit:** katal (kat).
 
 This is a measurement of catalytic activity used in biochemistry. 
 
 
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | katal | Katal | kat | value | value | 
 
 
 ----
@@ -483,13 +625,21 @@ This is a measurement of catalytic activity used in biochemistry.
 ```
 VSCP_TYPE_MEASUREMENT_VOLUME
 ```
-**Default unit:** cubic meter (m³)   
-**Opt. unit:** Liter (dm³) (1), millilitre (cm³) (2) , decilitre (100 cm³) (3), centilitre (10 cm³) (4, Level II only)
 
 This is a measurement of volume. 
 
 
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | cubic meter | Cubic meter | m³ | value | value | 
+ | 1 | litre | Litre | dm³ | value/1e3 | value*1e3 | 
+ | 2 | millilitre | Millilitre | cm³ | value/1e6 | value*1e6 | 
+ | 3 | decilitre | Decilitre | dl | value/1e4 | value*1e4 | 
+ | 4 | centilitre (Only available in Level II) | Centilitre | cl | value/1e5 | value*1e5 | 
 
 
 ----
@@ -500,12 +650,17 @@ This is a measurement of volume.
 ```
 VSCP_TYPE_MEASUREMENT_SOUND_INTENSITY
 ```
-**Default unit:** W/m2, watt per square meter. 
 
 This is a measurement of sound intensity (acoustic intensity). 
 
  
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | watt per square meter | watt per square meter | W/m² | value | value | 
 
 
 ----
@@ -516,15 +671,20 @@ This is a measurement of sound intensity (acoustic intensity).
 ```
 VSCP_TYPE_MEASUREMENT_ANGLE
 ```
-* **Default unit:** radian (rad) (Plane angles).   
-* **Opt Unit:** degree (1).
-* **Opt Unit:** arcminute (2).
-* **Opt Unit:** arcseconds (3).
 
 This is a measurement of an angle or a direction or similar. 
 
   
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | radian | Radian | rad | value | value | 
+ | 1 | degree | Degree | ° | value*3.141592653589793/180 | value*180/3.141592653589793 | 
+ | 2 | arcminute | Arcminute | arcmin | value*3.141592653589793/10800 | value*10800/3.141592653589793 | 
+ | 3 | arcsecond | Arcsecond | arcsec | value*3.141592653589793/648000 | value*648000/3.141592653589793 | 
 
 
 ----
@@ -535,13 +695,18 @@ This is a measurement of an angle or a direction or similar.
 ```
 VSCP_TYPE_MEASUREMENT_POSITION
 ```
-**Default unit:** Longitude.  
-**Opt. unit:** Latitude (1).
 
 This is a (decimal) measurement of a position as of WGS 84. Normally given as a floating point value. See [./class1.gps.md](CLASS1.GPS) for a better candidate to use for position data.
 
  
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | Longitude | Longitude | long | value | value | 
+ | 1 | Latitude | Latitude | lat | value | value | 
 
 
 ----
@@ -552,15 +717,20 @@ This is a (decimal) measurement of a position as of WGS 84. Normally given as a 
 ```
 VSCP_TYPE_MEASUREMENT_SPEED
 ```
-**Default unit:** Meters per second.   
-**Optional unit:** Kilometers per hour (1)  
-**Optional unit:** Miles per hour (2)  
-**Optional unit:** Knot (kt) (3)
 
 This is a measurement of a speed. 
 
  
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | meter per second | Meters per second | m/s | value | value | 
+ | 1 | kilometers per hour | Kilometers per hour | km/h | value/3.6 | value*3.6 | 
+ | 2 | miles per hour | Miles per hour | mph | value*0.44704 | value/0.44704 | 
+ | 3 | knot | International nautical mile per hour [1 kt = 1 INM/h] | kt | value*1852/3600 | value*3600/1852 | 
 
 
 ----
@@ -571,12 +741,17 @@ This is a measurement of a speed.
 ```
 VSCP_TYPE_MEASUREMENT_ACCELERATION
 ```
-**Default unit:** Metre per second squared (m/s²).
 
 This is a measurement of acceleration. 
 
 
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | Metre per second squared | Metre per second squared | m/s² | value | value | 
 
 
 ----
@@ -587,12 +762,17 @@ This is a measurement of acceleration.
 ```
 VSCP_TYPE_MEASUREMENT_TENSION
 ```
-**Default unit:** N/m.
 
 This is a measurement of tension. 
 
 
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | newton per meter | Newton per meter | N/m | value | value | 
 
 
 ----
@@ -603,12 +783,17 @@ This is a measurement of tension.
 ```
 VSCP_TYPE_MEASUREMENT_HUMIDITY
 ```
-**Default unit:** Relative percentage 0-100%.
 
 This is a measurement of relative moistness (Humidity). 
 
  
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | relative humidity (0-100%) | Relative humidity (0-100%) | % | value | value | 
 
 
 ----
@@ -619,13 +804,18 @@ This is a measurement of relative moistness (Humidity).
 ```
 VSCP_TYPE_MEASUREMENT_FLOW
 ```
-**Default unit:** Cubic meters/second.   
-**Opt. unit:** Liters/Second (1).
 
 This is a measurement of flow. 
 
  
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | cubic meters per second | Cubic meters per second | m³/s | value | value | 
+ | 1 | litres per second | Litres per second | dm³/s | value/1000 | value*1000 | 
 
 
 ----
@@ -636,12 +826,17 @@ This is a measurement of flow.
 ```
 VSCP_TYPE_MEASUREMENT_THERMAL_RESISTANCE
 ```
-**Default unit:** Thermal ohm K/W.
 
 This is a measurement of thermal resistance. 
 
  
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | kelvins per watt | Kelvins per watt | K/W | value | value | 
 
 
 ----
@@ -652,12 +847,17 @@ This is a measurement of thermal resistance.
 ```
 VSCP_TYPE_MEASUREMENT_REFRACTIVE_POWER
 ```
-**Default unit:** dioptre (dpt) m-1.
 
 This is a measurement of refractive (optical) power. 
 
 
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | refractive (optical) power | Refractive (optical) power | dpt | value | value | 
 
 
 ----
@@ -668,13 +868,19 @@ This is a measurement of refractive (optical) power.
 ```
 VSCP_TYPE_MEASUREMENT_DYNAMIC_VISCOSITY
 ```
-**Default unit:**  pascal second
-**optional units** poiseuille (Pl) = 1, poise (P) = 2
 
 This is a measurement of dynamic viscosity. 
 
 
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | pascal second | Pascal second | Pa s | value | value | 
+ | 1 | poiseuille | Poiseuille | Pl | value | value | 
+ | 2 | poise | poise | P | value/10 | value*10 | 
 
 
 ----
@@ -685,12 +891,17 @@ This is a measurement of dynamic viscosity.
 ```
 VSCP_TYPE_MEASUREMENT_SOUND_IMPEDANCE
 ```
-**Default unit:** rayl (Pa·s/m)
 
 This is a measurement of specific acoustic impedance (sound pressure divided by particle velocity). 
 
  
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | rayl | Rayl (pascal second per metre) | Pa·s/m | value | value | 
 
 
 ----
@@ -701,12 +912,17 @@ This is a measurement of specific acoustic impedance (sound pressure divided by 
 ```
 VSCP_TYPE_MEASUREMENT_SOUND_RESISTANCE
 ```
-**Default unit:** Acoustic ohm Pa · s/ m³.
 
 This is a measurement of sound resistance.
 
 
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | acoustic ohm | Acoustic ohm | Pa·s/m³ | value | value | 
 
 
 ----
@@ -717,12 +933,17 @@ This is a measurement of sound resistance.
 ```
 VSCP_TYPE_MEASUREMENT_ELECTRIC_ELASTANCE
 ```
-**Default unit:** daraf (F-1).
 
 This is a measurement of electric elasticity. 
 
   
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | reciprocal farad (daraf) | Reciprocal farad (daraf) | 1/F | value | value | 
 
 
 ----
@@ -733,12 +954,17 @@ This is a measurement of electric elasticity.
 ```
 VSCP_TYPE_MEASUREMENT_LUMINOUS_ENERGY
 ```
-**Default unit:** talbot ( tb = lm * s) 
 
 This is a measurement of luminous energy.
 
  
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | talbot | Talbot | tb | value | value | 
 
 
 ----
@@ -749,12 +975,17 @@ This is a measurement of luminous energy.
 ```
 VSCP_TYPE_MEASUREMENT_LUMINANCE
 ```
-**Default unit:** cd / m²) (non SI unit = nit)
 
 This is a measurement of luminance.
 
 
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | candela per square metre | Candela per square metre | cd/m² | value | value | 
 
 
 ----
@@ -765,15 +996,21 @@ This is a measurement of luminance.
 ```
 VSCP_TYPE_MEASUREMENT_CHEMICAL_CONCENTRATION_MOLAR
 ```
-**Default unit:** mol/m3.
-**Opt. unit:** mol/L (1), ppm (2), percent (3)
 
-ppm and percent can not be converted to mol/m3 without knowing the substance.
 
 This is a measurement of chemical mol/ppm/percent concentration. 
 
  
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | mol per cubic metre | Mol per cubic metre | mol/m³ | value | value | 
+ | 1 | mol per litre | Mol per litre | mol/L | value*1000 | value/1000 | 
+ | 2 | ppm | Parts per million | ppm | value | value | 
+ | 3 | percent | Percent | % | value | value | 
 
 
 ----
@@ -784,11 +1021,16 @@ This is a measurement of chemical mol/ppm/percent concentration.
 ```
 VSCP_TYPE_MEASUREMENT_CHEMICAL_CONCENTRATION_MASS
 ```
-**Default unit:** kg/m3.
 
 This is a measurement of chemical mass concentration. 
 
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | kilogram per cubic metre | Kilogram per cubic metre | kg/m³ | value | value | 
 
 
 ----
@@ -829,13 +1071,19 @@ Reserved
 ```
 VSCP_TYPE_MEASUREMENT_DEWPOINT
 ```
-**Default unit:** Kelvin.  
-**Opt. unit:** Degree Celsius (1), Fahrenheit (2)
 
 This is a measurement of the Dew Point. 
 
  
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | kelvin | Degrees Kelvin | K | value | value | 
+ | 1 | celsius | Degrees Celsius | °C | value + 273.15 | value - 273.15 | 
+ | 2 | fahrenheit | Degrees Fahrenheit | °F | (value + 459.67) * 5/9 | value * 9/5 - 459.67 | 
 
 
 ----
@@ -846,12 +1094,17 @@ This is a measurement of the Dew Point.
 ```
 VSCP_TYPE_MEASUREMENT_RELATIVE_LEVEL
 ```
-**Default unit:** Relative value.
 
 This is a relative value for a level measurement without a unit. It is just relative to the min/max value for the selected data representation, typically percentage or per mille or similar. 
 
  
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | relative value | relative | relative | value | value | 
 
 
 ----
@@ -862,13 +1115,19 @@ This is a relative value for a level measurement without a unit. It is just rela
 ```
 VSCP_TYPE_MEASUREMENT_ALTITUDE
 ```
-**Default unit:** Meter.  
-**Opt. unit:** Feet(1), inches (2)
 
 Altitude in meters. 
 
  
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | meter | meter | m | value | value | 
+ | 1 | feet | Feet | ft | value*0.3048 | value/0.3048 | 
+ | 2 | inch | Inch | in | value*0.0254 | value/0.0254 | 
 
 
 ----
@@ -879,13 +1138,20 @@ Altitude in meters.
 ```
 VSCP_TYPE_MEASUREMENT_AREA
 ```
-**Default unit:** square meter (m²)
-**Opt unit:** are (are) (1), hectare, (2), square kilometer (km²) (3)
 
 Area in square meter. 
 
  
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | square meter | Square meter | m² | value | value | 
+ | 1 | are | 1 are = 100 m2; | a | value*100 | value/100 | 
+ | 2 | hectare | 1 hectare = 100 ares = 10000 m2 = 0.01 km2 | ha | value*10000 | value/10000 | 
+ | 3 | square kilometer | Square kilometer | km² | value*1000000 | value/1000000 | 
 
 
 ----
@@ -896,11 +1162,16 @@ Area in square meter.
 ```
 VSCP_TYPE_MEASUREMENT_RADIANT_INTENSITY
 ```
-**Default unit:** watt per steradian ( W / sr )
 
 Radiated power per room angle. 
 
  
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | watt per steradian | Watt per steradian | W/sr | value | value | 
 
 
 ----
@@ -911,12 +1182,17 @@ Radiated power per room angle.
 ```
 VSCP_TYPE_MEASUREMENT_RADIANCE
 ```
-**Default unit:** watt per steradian per square metre ( W / (sr * m²) )
 
 This is the radiant flux emitted, reflected, transmitted or received by a surface.
 
   
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | watt per steradian per square metre | Watt per steradian per square metre | W⋅sr^−1⋅m^−2 | value | value | 
 
 
 ----
@@ -927,12 +1203,17 @@ This is the radiant flux emitted, reflected, transmitted or received by a surfac
 ```
 VSCP_TYPE_MEASUREMENT_IRRADIANCE
 ```
-**Default unit:** watt per square metre ( W / m² )
 
 Power emitted from or striking onto a surface or area. 
 
  
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | watt per square metre | Watt per square metre | W/m² | value | value | 
 
 
 ----
@@ -943,13 +1224,19 @@ Power emitted from or striking onto a surface or area.
 ```
 VSCP_TYPE_MEASUREMENT_SPECTRAL_RADIANCE
 ```
-**Default unit:** watt per steradian per square metre per nm (W·sr-1·m-2·nm-1)    
-**Opt. unit:** watt per steradian per square metre per metre (W·sr-1·m-2·m-1) (1), watt per steradian per square metre per hertz (W·sr-1·m-2·Hz-1) (2)
 
 Radiance of a surface per unit frequency or wavelength.
 
                         
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | watt per steradian per square metre per nanometre | Watt per steradian per square metre per nanometre | W·sr⁻¹·m⁻²·nm⁻¹ | value | value | 
+ | 1 | watt per steradian per square metre per metre | Watt per steradian per square metre per metre | W·sr⁻¹·m⁻²·m⁻¹ | value/1e9 | value*1e9 | 
+ | 2 | watt per steradian per square metre per hertz | Watt per steradian per square metre per hertz | W·sr⁻¹·m⁻²·Hz⁻¹ | value | value | 
 
 
 ----
@@ -960,13 +1247,19 @@ Radiance of a surface per unit frequency or wavelength.
 ```
 VSCP_TYPE_MEASUREMENT_SPECTRAL_IRRADIANCE
 ```
-**Default unit:** watt per square metre per nm (W·m-2·nm-1)   
-**Opt. unit:** watt per square metre per metre (W·m-2·m-1) (1), watt per square metre per hertz (W·m-2·Hz-1) (2)
 
 Irradiance of a surface per unit frequency or wavelength.
 
  
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | watt per square metre per nanometre | Watt per square metre per nanometre | W·m⁻²·nm⁻¹ | value | value | 
+ | 1 | watt per square metre per metre | Watt per square metre per metre | W·m⁻²·m⁻¹ | value/1e9 | value*1e9 | 
+ | 2 | watt per square metre per hertz | Watt per square metre per hertz | W·m⁻²·Hz⁻¹ | value | value | 
 
 
 ----
@@ -977,12 +1270,17 @@ Irradiance of a surface per unit frequency or wavelength.
 ```
 VSCP_TYPE_MEASUREMENT_SOUND_PRESSURE
 ```
-**Default unit:** pascal (Pa) 
 
 This is a measurement of sound pressure (acoustic pressure). 
 
  
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | pascal | Pascal | Pa | value | value | 
 
 
 ----
@@ -993,11 +1291,16 @@ This is a measurement of sound pressure (acoustic pressure).
 ```
 VSCP_TYPE_MEASUREMENT_SOUND_DENSITY
 ```
-**Default unit:** pascal (Pa) 
 
 Sound energy density or sound density is the sound energy per unit volume.
 
                         
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | pascal | Pascal | Pa | value | value | 
 
 
 ----
@@ -1008,12 +1311,17 @@ Sound energy density or sound density is the sound energy per unit volume.
 ```
 VSCP_TYPE_MEASUREMENT_SOUND_LEVEL
 ```
-**Default unit:** decibel (dB) 
 
 Sound level expressed in decibel. This event is supplied for convenience.
 
  
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | decibel | Decibel | dB | value | value | 
 
 
 ----
@@ -1024,14 +1332,19 @@ Sound level expressed in decibel. This event is supplied for convenience.
 ```
 VSCP_TYPE_MEASUREMENT_DOSE_EQUIVALENT
 ```
-**Default unit:** sievert (Sv).
 
-**Optional unit** rem (1)
 
 This is a measurement of a radiation dose (Equivalent dose of ionizing radiation). 
 
  
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | sievert | Sievert | Sv | value | value | 
+ | 1 | rem | Rem | rem | value/100 | value*100 | 
 
 
 ----
@@ -1042,11 +1355,16 @@ This is a measurement of a radiation dose (Equivalent dose of ionizing radiation
 ```
 VSCP_TYPE_MEASUREMENT_RADIATION_DOSE_EXPOSURE
 ```
-**Default unit:** coulomb per kilogram (C/kg).   
-**Optional unit:** Röntgen/R (1)
 
 This is a measurement of a radiation dose (Exposed dose of ionizing radiation). 
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | coulomb per kilogram | Coulomb per kilogram | C/kg | value | value | 
+ | 1 | röntgen | Röntgen | R | value*2.58e-4 | value/2.58e-4 | 
 
 
 ----
@@ -1057,7 +1375,6 @@ This is a measurement of a radiation dose (Exposed dose of ionizing radiation).
 ```
 VSCP_TYPE_MEASUREMENT_POWER_FACTOR
 ```
-**Default unit:** cos of phase angle.
 
 This is a measurement of a power factor. Power factor is an expression of energy efficiency. It is usually expressed as a percentage—and the lower the percentage, the less efficient power usage is.
 
@@ -1065,6 +1382,12 @@ Power factor (PF) is the ratio of working power, measured in kilowatts (kW), to 
 
 
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | cos(a) | Ratio between power in kW and apparent power in kVA | PF | value | value | 
 
 
 ----
@@ -1075,13 +1398,19 @@ Power factor (PF) is the ratio of working power, measured in kilowatts (kW), to 
 ```
 VSCP_TYPE_MEASUREMENT_REACTIVE_POWER
 ```
-**Default unit:** VAr  
-**Opt. unit:** kVAr (1), MVAr (2)
 
 In electric power transmission and distribution, volt-ampere reactive (VAr) is a unit of measurement of reactive power. Reactive power exists in an AC circuit when the current and voltage are not in phase. The term var was proposed by the Romanian electrical engineer Constantin Budeanu and introduced in 1930 by the IEC in Stockholm, which has adopted it as the unit for reactive power. Special instruments called varmeters are available to measure the reactive power in a circuit. The unit "var" is allowed by the International System of Units (SI) even though the unit var is representative of a form of power. SI allows one to specify units to indicate common sense physical considerations. Per EU directive 80/181/EEC (the "metric directive"), the correct symbol is lower-case "var", although the spellings "Var" and "VAr" are commonly seen, and "VAR" is widely used throughout the power industry.
 
 Definition from Wikipedia
 
+
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | VAr | Reactive effect in V*A | VAr | value | value | 
+ | 1 | kVAr | Reactive effect in kilo V*A | kVAr | value*1000 | value/1000 | 
+ | 2 | MVAr | Reactive effect in mega V*A | MVAr | value*1000000 | value/1000000 | 
 
 
 ----
@@ -1092,14 +1421,17 @@ Definition from Wikipedia
 ```
 VSCP_TYPE_MEASUREMENT_REACTIVE_ENERGY
 ```
-**Default unit:** kVArh  
-**Opt. unit:** MVArh (1), VArh (2)
 
 Reactive Energy is the electrical Energy produced, flowing or supplied by an electric circuit during a time interval, measured in units of kVArh or standard multiples thereof.
 
-The default unit is kVArh rather than the base unit VArh for historical reasons; VArh is available as unit 2.
 
+### Units
 
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | kVArh | Reactive energy in kilo V*A*h | kVArh | value | value | 
+ | 1 | MVArh | Reactive energy in mega V*A*h | MVArh | value*1000 | value/1000 | 
+ | 2 | VArh | Reactive energy in V*A*h | VArh | value/1000 | value*1000 | 
 
 
 ----

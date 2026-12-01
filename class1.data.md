@@ -63,26 +63,17 @@ Relative strength.
  | Data byte | Description                         | 
  | :---------: | -----------                       | 
  | 0         | Data coding.                        | 
- | 1-7       | Data with format defined by byte 0. | 
+ | 1-7       | Data with format defined by byte 0. |
 
-### Coding of units (Level I)
+### Units
 
- | Code | Description  | 
- | :----: | ----------- | 
- | 0    | **Byte count = 2**: Min = 0, Max = 255 <br> **Byte count = 3**: Min = 0, Max = 65535 <br> and so on... | 
- | 1    | dB (decibel, relative level) | 
- | 2    | dBV (decibel relative to 1 V) | 
- | 3    | dBm (decibel relative to 1 mW) | 
-
-### Coding of units (Level II)
-
-Units 0-3 are the same as for Level I. Level II adds
-
- | Code | Description  | 
- | :----: | ----------- | 
- | 4    | dBu (decibel relative to 0.775 V), Level II only | 
-
-dBu and dBV differ by a fixed offset: dBu = dBV + 2.2185 (20·log10(1/0.775)). A Level I node can send dBV (2) and the receiver can show the value as dBu.
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | Integer | Integer value from 0 to a maximum set by the byte count (byte count 2: 0-255, byte count 3: 0-65535, ...). |  | value | value | 
+ | 1 | dB | Relative level in decibel. | dB | value | value | 
+ | 2 | dBV | Voltage level in decibel relative to 1 V. | dBV | value | value | 
+ | 3 | dBm | Power level in decibel relative to 1 mW. | dBm | value | value | 
+ | 4 | dBu (Only available in Level II) | Voltage level in decibel relative to 0.775 V (Level II only). | dBu | value | value | 
 
 ----
 
@@ -95,16 +86,14 @@ Signal Level is a relative strength value that (as default) has its maximum at 1
  | Data byte | Description                         | 
  | :---------: | -----------                         | 
  | 0         | Data coding.                        | 
- | 1-7       | Data with format defined by byte 0. | 
+ | 1-7       | Data with format defined by byte 0. |
 
-### Coding of units (Level I)
- | Code | Description                                                                                        | 
- | :----: | -----------                                                                                        | 
- | 0    | (0-100) percentage.                                                                               | 
- | 1    | **Byte count = 2**: Min = 0, Max = 255<br>**Byte count = 3**: Min = 0, Max = 65535<br>  and so on... | 
+### Units
 
-
-Units for Level II are the same as for Level I for the first four units.
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | Percent | Level 0-100 percent. |  | value | value | 
+ | 1 | Integer | Integer value. |  | (value*100)/max | value | 
 
 ----
 
@@ -119,16 +108,13 @@ Signal Quality be used to give an indication of the quality of the digital part 
  | 0         | Data coding.                        |
  | 1-7       | Data with format defined by byte 0. |
 
-### Coding of units (Level I)
+### Units
 
- | Code | Description                                                                                        |
- | :----: | -----------                                                                                        |
- | 0    | 0-100, Percent                                                                                     |
- | 1    | **Byte count = 2**: Min = 0, Max = 255  **Byte count = 3**: Min = 0, Max = 65535  and so on... |
- | 2    | dBm  |
- | 3    | To be defined |
-
-Units for Level II are the same as for Level I for the first four units.
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | Percent | Level 0-100 percent. |  | value | value | 
+ | 1 | Integer | Integer value. |  | value | value | 
+ | 2 | RSSI | Receive Signal Strength in dBm. |  | value | value | 
 
 ----
 
@@ -143,6 +129,17 @@ General counter value. First data byte defines format.
  | 0         | Data coding.                        | 
  | 1-7       | Data with format defined by byte 0. | 
 
+| Code | Description                                                                                        |
+ | :----: | -----------                                                                                     |
+ | 0    | Count                                                                                   |
+ | 1    | Reserved |
+ | 2    | Reserved |
+ | 3    | Reserved |
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | Counts | Counter value. |  | value | value | 
 
 ----
 
@@ -157,6 +154,21 @@ Parts per x. Amount or usage of some resource.
  | 0         | Data coding  | 
  | 1-7 | data as of coding |
 
+| Code | Description                                                                                        |
+ | :----: | -----------                                                                                     |
+ | 0    | 0-100, Percent                                                                                    |
+ | 1    | 0-1000 PPT - Parts per thousand |
+ | 2    | 0-1000000 PPM - Parts per million |
+ | 3    | 0-1000000000 PPB - Parts per billion |
+ 
+### Units
+
+ | Unit | Name | Description | Symbol | To unit 0 | From unit 0 | 
+ | :----: | ---- | ----------- | :----: | --------- | ----------- | 
+ | 0 | Percent | Parts per hundred. | % | value | value | 
+ | 1 | ppt | Parts per thousand. | ‰ | value/100 | value*100 | 
+ | 2 | ppm | Parts per million. | ㏙ | value/1000000 | value*1000000 | 
+ | 3 | ppb | Parts per billion. | ppb | value/1000000000 | value*1000000000 | 
 
 ----
 
@@ -169,7 +181,7 @@ A numerical discrete state.
  | Data byte | Description  | 
  | :---------: | -----------  | 
  | 0         | Data coding  | 
- | 1-7 | data as of coding |
+ | 1-7 | Data as of coding |
 
 
 ----
