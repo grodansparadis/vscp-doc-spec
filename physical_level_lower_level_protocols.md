@@ -26,7 +26,7 @@ Below the implemented transports is described.
 *  [VSCP over TCP/IP](./vscp_over_tcp_ip.md)
 *  [VSCP over Ethernet (raw Ethernet)](./vscp_over_ethernet_raw_ethernet.md)
 *  [VSCP over UDP](./vscp_over_udp.md)
-*  [VSCP over TCP/IP Multicast](./vscp_over_tcp_ip_multicast.md)
+*  [VSCP over Multicast](./vscp_over_multicast.md)
 *  [VSCP websocket](./vscp_websocket.md)
 *  [VSCP REST](./vscp_rest.md)
 *  [VSCP over CAN (CAN4VSCP)](./vscp_over_can_can4vscp.md)

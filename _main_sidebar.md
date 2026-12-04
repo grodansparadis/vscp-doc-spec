@@ -21,10 +21,10 @@
    * [Dumb nodes](./vscp_dumb.md)
    * [VSCP general binary protocol (VSCP-GBP)](./vscp_over_binary.md)
    * [VSCP over TCP/IP](./vscp_over_tcp_ip.md)
-     * * [VSCP tcp/ip link protocol](./vscp_tcpiplink.md)
+     * [VSCP tcp/ip link protocol](./vscp_tcpiplink.md)
    * [VSCP over Ethernet (raw Ethernet)](./vscp_over_ethernet_raw_ethernet.md)
    * [VSCP over UDP](./vscp_over_udp.md)
-   * [VSCP over TCP/IP Multicast](./vscp_over_multicast.md)
+   * [VSCP over Multicast](./vscp_over_multicast.md)
    * [VSCP over websocket](./vscp_websocket.md)
    * [VSCP over RESTful interface](./vscp_rest.md)
    * [VSCP over CAN (CAN4VSCP)](./vscp_over_can_can4vscp.md)
@@ -51,5 +51,7 @@
   * [VSCP HTML demo](https://demo.vscp.org/)
   * [General VSCP wiki](https://github.com/grodansparadis/vscp/wiki)
 
-
-
+* Helpers
+  * [VSCP Event Explorer](http://vscp.org/helpers/vscp-event-explorer/)
+  * [VSCP Filter Builder](https://vscp.org/helpers/vscp-filter-builder/)
+  * [Downloadable Event data](http://vscp.org/events/)
