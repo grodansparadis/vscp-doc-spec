@@ -152,14 +152,15 @@ The data should be represented as an ASCII numerical string. Max seven character
 
 Data is coded as a signed integer. The integer is coded in the bytes that follows and can be 1-7 bytes where the most significant byte always is in byte 1 (big endian).
 
-
-*  If total event length=2 the data is a 8-bit integer or 1 byte. 
-*  If total event length=3 the data is a 16-bit integer or 2 bytes. 
-*  If total event length=4 the data is a 24-bit integer or 3 bytes. 
-*  If total event length=5 the data is a 32-bit integer or 4 bytes.
-*  If total event length=6 the data is a 40-bit integer or 5 bytes. 
-*  If total event length=7 the data is a 48-bit integer or 6 bytes. 
-*  If total event length=8 the data is a 56-bit integer or 7 bytes. 
+| Total event length | Description |
+| :----: | ----------- |
+| 2 | Data form a 8-bit signed integer of 1 byte |
+| 3 | Data form a 16-bit signed integer of 2 bytes | 
+| 4 | Data form a 24-bit signed integer of 3 bytes |
+| 5 | Data form a 32-bit signed integer of 4 bytes |
+| 6 | Data form a 40-bit signed integer of 5 bytes |
+| 7 | Data form a 48-bit signed integer of 6 bytes |
+| 8 | data form a 56-bit signed integer of 7 bytes |
 
 ##### 100b Normalized integer format( 0x80 )
 
