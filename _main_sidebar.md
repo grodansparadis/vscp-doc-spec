@@ -54,4 +54,5 @@
 * Helpers
   * [VSCP Event Explorer](http://vscp.org/helpers/vscp-event-explorer/)
   * [VSCP Filter Builder](https://vscp.org/helpers/vscp-filter-builder/)
+  * [Measurement units](http://vscp.org/helpers/vscp-unit/vscp-measurement-helper.html)
   * [Downloadable Event data](http://vscp.org/events/)

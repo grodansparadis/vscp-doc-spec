@@ -119,13 +119,15 @@ For the measurement class and the data class all data is sent in a form that is 
 
 As a guideline the format defined bellow for the first data byte of a data frame can be used but if a user likes to use another format it is perfectly fine to do so. 
 
+There is a [convinient helper here](http://vscp.org/helpers/vscp-unit/vscp-measurement-helper.html) for coding/decoding meaurement data
+
 ### Definitions for bits in control byte
 
 ```mermaid
 packet
-  +3: "Coding"
-  +2: "Unit"
-  +3: "Sensor index"
+  -3: "Coding"
+  -2: "Unit"
+  -3: "Sensor index"
 ```
 
 Tells how data that follows should be interpreted. This is used for [CLASS1.MEASUREMENT](./class1.measurement.md) and [CLASS1.DATA](./class1.data.md) among others. 
