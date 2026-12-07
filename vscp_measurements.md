@@ -123,12 +123,12 @@ There is a [convinient helper here](http://vscp.org/helpers/vscp-unit/vscp-measu
 
 ### Definitions for bits in control byte
 
-```mermaid
-packet
-  +3: "7:5 Coding"
-  +2: "4:3 Unit"
-  +3: "2:0 Sensor index"
-```
+
+| Bits | Field |
+| ---- | ----- |
+| 7:5  | Coding |
+| 4:3  | Unit |
+| 2:0  | Sensor index |
 
 Tells how data that follows should be interpreted. This is used for [CLASS1.MEASUREMENT](./class1.measurement.md) and [CLASS1.DATA](./class1.data.md) among others. 
 
