@@ -169,3 +169,5 @@
  * [CLASS2.VSCPD = 65535 (0xffff)](./class2.vscpd.md)
     
  
+* [Whole manual (print)](print.md)
+* [Manual as PDF](https://github.com/grodansparadis/vscp-doc-spec/releases/download/docs-latest/vscp-doc-spec.pdf)

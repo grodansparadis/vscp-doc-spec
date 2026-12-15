@@ -29,3 +29,10 @@ Collected in a package described as **VSCP & friends** a complete solution frame
 
 
 [filename](./bottom_copyright.md ':include')
+
+## Manual as PDF
+
+The whole manual is available as a PDF:
+[vscp-doc-spec.pdf](https://github.com/grodansparadis/vscp-doc-spec/releases/download/docs-latest/vscp-doc-spec.pdf) (latest, made from the docs on master).
+Every release includes the PDF manual of its own version, made by the
+**PDF manual** workflow; see [tools/README.md](tools/README.md).

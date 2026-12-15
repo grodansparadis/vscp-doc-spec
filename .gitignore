@@ -20,3 +20,6 @@ _work
 
 # Codacy tooling
 .codacy/
+
+# PDF manual made locally (docs tools/make-pdf.mjs)
+/vscp-doc-spec.pdf
