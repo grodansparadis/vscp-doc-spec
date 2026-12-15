@@ -793,7 +793,7 @@ Send event to the device. The event is sent as the command argument in the same 
 ---
 ---
 
-## RETR - Retrieve one or more events
+## RETR - Retrieve one or more events :id=retr
 
 Retrieve one or more events from the remote queue. The command argument is the number of events to retrieve. If the command argument is zero or absent, one event will be retrieved. If the command argument is greater than zero that number of events will be retrieved (if available).
 

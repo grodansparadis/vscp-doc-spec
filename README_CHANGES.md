@@ -176,12 +176,12 @@ section about addressing. |
  | 2017-05-30 | AKHE | The Multicast and UDP frames now contain the UTC time block just as the VSCP events do. Encryption codes defined for UDP/Multicast. |
  | 2017-01-12 | AKHE | CLASS1.MEASUREZONE(65) and CLASS1.SETVALUEZONE(85) had wrong description of data content |
  | 2016-12-29 | AKHE | Added new classes \\ CLASS1.MEASUREMENT, VSCP_TYPE_MEASUREMENT_SOUND_DENSITY, 59 \\  CLASS1.MEASUREMENT, VSCP_TYPE_MEASUREMENT_SOUND_LEVEL,60 \\  CLASS1.DIAGNOSTIC, VSCP_TYPE_DIAGNOSTIC_EXT_IC_FAIL,79 \\  CLASS1.ALARM, VSCP_TYPE_ALARM_ARM,10 \\ CLASS1.ALARM, VSCP_TYPE_ALARM_DISARM,11 \\ CLASS1.INFORMATION, VSCP_TYPE_INFORMATION_DATE,72 \\  CLASS1.INFORMATION, VSCP_TYPE_INFORMATION_TIME,73 \\ CLASS1.INFORMATION, VSCP_TYPE_INFORMATION_WEEKDAY,74  |
- | 2016-10-11 | AKHE | Preliminary info about [Setup screens](./vscp_module_description_file.md#setup_screens) added. |
+ | 2016-10-11 | AKHE | Preliminary info about [Setup screens](./vscp_module_description_file.md#setup_xml) added. |
  | 2016-03-23 | AKHE | Added some more descriptive text to the logging class [CLASS1.LOG](./class1.log.md#description) |
  | 2016-03-18 | AKHE | Added new event CLASS2.VSCPD, New Calculation (30) |
  | 2016-02-11 | AKHE | Added some more info about the string measurement format CLASS2.MEASUREMENT_STR   |
  | 2016-01-13 | AKHE | Added JSON event spec. (./level_ii_specifics#json_representation.md) and measurement optional tags |
- | 2015-11-18 | AKHE | Abstraction types listed/defined [here](vscp_register_abstraction_model.md#abstractions) |
+ | 2015-11-18 | AKHE | Abstraction types listed/defined [here](vscp_register_abstraction_model.md#register_abstraction_model) |
  | 2015-10-23 | AKHE | Allow for real text name to appear in heat beat data for a Level II node  |
  | 2015-10-21 | AKHE | Added CLASS2.INFORMATION, Type=3 (0x03) Proxy heart beat.  |
  | 2015-10-21 | AKHE | Added CLASS2.PROTOCOL, Type=20 (0x14) High end server capabilities  |

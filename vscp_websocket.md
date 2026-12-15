@@ -135,7 +135,7 @@ E;0,30,5,0,2000-01-01T12:33:14,0,FF:FF:FF:FF:FF:FF:FF:FE:00:26:55:CA:00:06:00:00
  | [OPEN](#ws1-open)               | 0 | Open channel   | 
  | [CLOSE](#ws1-close)             | 0 | Close channel  | 
  | [SETFILTER](#ws1-sf)            | 6 | Set filter     | 
- | [CLRQUEUE](#ws1-clr)            | 1 | Clear input queue | 
+ | [CLRQUEUE](#ws1-clrq)            | 1 | Clear input queue | 
  | [Send event](#ws1-send-event)   | 6 | Send event | 
 
 
@@ -524,14 +524,14 @@ Defaults are set for missing fields.
 
  | Command | Privilege | Description    | 
  | ------- | :---------: | -----------  | 
- | [NOOP](#ws2-noop)               | 0 | No operation   | 
+ | NOOP                            | 0 | No operation   | 
  | [VERSION](#ws2-version)         | 0 | get protocol version   | 
  | [COPYRIGHT](#ws2-copyright)     | 0 | get interface copyright   | 
  | [AUTH](#ws2-auth)               | 0 | Authentication | 
  | [OPEN](#ws2-open)               | 0 | Open channel   | 
  | [CLOSE](#ws2-close)             | 0 | Close channel  | 
- | [SETFILTER](#ws2-sf)            | 6 | Set filter     | 
- | [CLRQUEUE](#ws1-clr)            | 1 | Clear input queue | 
+ | [SETFILTER](#ws2-setfilter)            | 6 | Set filter     | 
+ | [CLRQUEUE](#ws2-clrqueue)            | 1 | Clear input queue | 
  | [Send event](#ws1-send-event)   | 6 | Send event | 
 
 

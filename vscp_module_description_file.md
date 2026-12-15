@@ -504,9 +504,9 @@ Any number of language specific descriptions and/or infourl's can be set for eac
 </boot>
 ```
 
-The bootloader block specify the bootloader algorithm that should be used to download firmware code to the module. The code for a specific module is defined in standard register *151/0x97*. The possible codes is here [CLASS1.PROTOCOL, Type=12](./class1.protocol.md#id=type12).
+The bootloader block specify the bootloader algorithm that should be used to download firmware code to the module. The code for a specific module is defined in standard register *151/0x97*. The possible codes is here [CLASS1.PROTOCOL, Type=12](./class1.protocol.md#type12).
 
-Firmware listed in the *Module Description File* file block have a [targetcode](#firmware) as an attribute. This code specify the hardware for a version of the a module the firmware is intended for. Typically the code is different for modules of the same type which have different versions of micro processor, memory, peripherals etc and therefore need different versions of the firmware. A bootloader should read this register and verify the targetcode with the content of the target code registers before loading firmware as loading wrong firmware version can brick a module.
+Firmware listed in the *Module Description File* file block have a [targetcode](#firmware_xml) as an attribute. This code specify the hardware for a version of the a module the firmware is intended for. Typically the code is different for modules of the same type which have different versions of micro processor, memory, peripherals etc and therefore need different versions of the firmware. A bootloader should read this register and verify the targetcode with the content of the target code registers before loading firmware as loading wrong firmware version can brick a module.
 
 ### Registers :id=registers_xml
 
@@ -767,7 +767,7 @@ You can define a register as a bit field. A bit field is a register that is spli
 </reg>
 ```
 
-As seen above [valuelists](#register_value_lists) can be used for bit fields as well. See docs above.
+As seen above [valuelists](#register_value_lists_xml) can be used for bit fields as well. See docs above.
 
 ##### Attributes
 
@@ -1849,9 +1849,9 @@ The infourl is optional.
 }
 ```
 
-The bootloader object specify the bootloader algorithm that should be used to download firmware code to the module. The code for a specific module is defined in standard register *151/0x97*. The possible codes is here [CLASS1.PROTOCOL, Type=12](./class1.protocol.md#id=type12).
+The bootloader object specify the bootloader algorithm that should be used to download firmware code to the module. The code for a specific module is defined in standard register *151/0x97*. The possible codes is here [CLASS1.PROTOCOL, Type=12](./class1.protocol.md#type12).
 
-Firmware listed in the *Module Description File* file block have a [targetcode](#firmware) as an attribute. This code specify the hardware for a version of the a module the firmware is intended for. Typically the code is different for modules of the same type which have different versions of micro processor, memory, peripherals etc and therefore need different versions of the firmware. A bootloader should read this register and verify the targetcode with the content of the target code registers before loading firmware as loading wrong firmware version can brick a module.
+Firmware listed in the *Module Description File* file block have a [targetcode](#firmware_xml) as an attribute. This code specify the hardware for a version of the a module the firmware is intended for. Typically the code is different for modules of the same type which have different versions of micro processor, memory, peripherals etc and therefore need different versions of the firmware. A bootloader should read this register and verify the targetcode with the content of the target code registers before loading firmware as loading wrong firmware version can brick a module.
 
 #### Files :id=files_json
 
