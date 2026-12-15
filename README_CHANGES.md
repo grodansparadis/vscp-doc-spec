@@ -7,6 +7,8 @@ is tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+- New page "Level I and Level II nodes": how the two kinds of nodes differ (addressing, event size, register space and register events, interfaces and their GUIDs, and how a client tells them apart).
+
 ## v1.25.1 - 2026-12-01
 
 - Consolidated the specification history here; vscp_specification_history.md now points to this file.

@@ -1,5 +1,7 @@
 # VSCP Level I Specifics
 
+See [Level I and Level II nodes](./vscp_level_i_vs_level_ii.md) for how Level I and Level II nodes differ.
+
 ## Level I node types
 
 Each Level I segment can contain two types of nodes: dynamic nodes and hard-coded nodes.

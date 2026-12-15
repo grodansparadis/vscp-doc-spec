@@ -1,5 +1,7 @@
 # VSCP Level II Specifics
 
+See [Level I and Level II nodes](./vscp_level_i_vs_level_ii.md) for how Level I and Level II nodes differ.
+
 See also [VSCP over TCP/IP](./vscp_over_tcp_ip.md), which defines additional Level II details for lower-level implementations.
 
 Level II nodes are intended for higher-bandwidth media than Level I nodes. Level II does not use the Level I nickname procedure; consequently, the full 16-byte GUID is included in every event.

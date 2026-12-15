@@ -8,6 +8,7 @@
   * [General VSCP concepts](./vscp_general.md)
   * [VSCP Level I Specifics](./vscp_level_i_specifics.md)
   * [VSCP Level II Specifics](./vscp_level_ii_specifics.md)
+  * [Level I and Level II nodes](./vscp_level_i_vs_level_ii.md)
   * [Globally Unique Identifiers GUID](./vscp_globally_unique_identifiers.md)
   * [Assigned GUIDs](assigned_guids.md)
   * [Register Abstraction Model](./vscp_register_abstraction_model.md)
