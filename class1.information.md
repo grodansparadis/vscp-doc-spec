@@ -1391,4 +1391,100 @@ Proximity detected.
 
 ----
 
+## Type=89 (0x59) - Moonrise :id=type89
+```
+VSCP_TYPE_INFORMATION_MOONRISE
+```
+A node indicates that moonrise is detected/calculated: the upper edge of the moon is on the horizon, rising.
+
+ | Data byte | Description                                                        | 
+ | :---------: | -----------                                                        | 
+ | 0         | Index for device. Set to zero if not used.                         | 
+ | 1         | Zone for which event applies to (0-254). 255 is all zones.         | 
+ | 2         | Sub-zone for which event applies to (0-255). 255 is all sub-zones. | 
+
+The time of the event is the time of the moon event. See also [CLASS1.INFORMATION, Type=44 (Sunrise)](./class1.information.md#type44) and [Type=45 (Sunset)](./class1.information.md#type45), and Types 89-94 for the other moon events.
+
+----
+
+## Type=90 (0x5A) - Moonset :id=type90
+```
+VSCP_TYPE_INFORMATION_MOONSET
+```
+A node indicates that moonset is detected/calculated: the upper edge of the moon is on the horizon, setting.
+
+ | Data byte | Description                                                        | 
+ | :---------: | -----------                                                        | 
+ | 0         | Index for device. Set to zero if not used.                         | 
+ | 1         | Zone for which event applies to (0-254). 255 is all zones.         | 
+ | 2         | Sub-zone for which event applies to (0-255). 255 is all sub-zones. | 
+
+The time of the event is the time of the moon event. See also [CLASS1.INFORMATION, Type=44 (Sunrise)](./class1.information.md#type44) and [Type=45 (Sunset)](./class1.information.md#type45), and Types 89-94 for the other moon events.
+
+----
+
+## Type=91 (0x5B) - New moon :id=type91
+```
+VSCP_TYPE_INFORMATION_NEW_MOON
+```
+A node indicates that it is new moon (the moon between the earth and the sun, not lit as seen from the earth).
+
+ | Data byte | Description                                                        | 
+ | :---------: | -----------                                                        | 
+ | 0         | Index for device. Set to zero if not used.                         | 
+ | 1         | Zone for which event applies to (0-254). 255 is all zones.         | 
+ | 2         | Sub-zone for which event applies to (0-255). 255 is all sub-zones. | 
+
+The time of the event is the time of the moon event. See also [CLASS1.INFORMATION, Type=44 (Sunrise)](./class1.information.md#type44) and [Type=45 (Sunset)](./class1.information.md#type45), and Types 89-94 for the other moon events.
+
+----
+
+## Type=92 (0x5C) - First quarter moon :id=type92
+```
+VSCP_TYPE_INFORMATION_FIRST_QUARTER_MOON
+```
+A node indicates that it is first quarter (half moon, waxing).
+
+ | Data byte | Description                                                        | 
+ | :---------: | -----------                                                        | 
+ | 0         | Index for device. Set to zero if not used.                         | 
+ | 1         | Zone for which event applies to (0-254). 255 is all zones.         | 
+ | 2         | Sub-zone for which event applies to (0-255). 255 is all sub-zones. | 
+
+The time of the event is the time of the moon event. See also [CLASS1.INFORMATION, Type=44 (Sunrise)](./class1.information.md#type44) and [Type=45 (Sunset)](./class1.information.md#type45), and Types 89-94 for the other moon events.
+
+----
+
+## Type=93 (0x5D) - Full moon :id=type93
+```
+VSCP_TYPE_INFORMATION_FULL_MOON
+```
+A node indicates that it is full moon.
+
+ | Data byte | Description                                                        | 
+ | :---------: | -----------                                                        | 
+ | 0         | Index for device. Set to zero if not used.                         | 
+ | 1         | Zone for which event applies to (0-254). 255 is all zones.         | 
+ | 2         | Sub-zone for which event applies to (0-255). 255 is all sub-zones. | 
+
+The time of the event is the time of the moon event. See also [CLASS1.INFORMATION, Type=44 (Sunrise)](./class1.information.md#type44) and [Type=45 (Sunset)](./class1.information.md#type45), and Types 89-94 for the other moon events.
+
+----
+
+## Type=94 (0x5E) - Last quarter moon :id=type94
+```
+VSCP_TYPE_INFORMATION_LAST_QUARTER_MOON
+```
+A node indicates that it is last quarter (half moon, waning).
+
+ | Data byte | Description                                                        | 
+ | :---------: | -----------                                                        | 
+ | 0         | Index for device. Set to zero if not used.                         | 
+ | 1         | Zone for which event applies to (0-254). 255 is all zones.         | 
+ | 2         | Sub-zone for which event applies to (0-255). 255 is all sub-zones. | 
+
+The time of the event is the time of the moon event. See also [CLASS1.INFORMATION, Type=44 (Sunrise)](./class1.information.md#type44) and [Type=45 (Sunset)](./class1.information.md#type45), and Types 89-94 for the other moon events.
+
+----
+
 [filename](./bottom_copyright.md ':include')

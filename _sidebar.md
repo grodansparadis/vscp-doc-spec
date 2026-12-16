@@ -55,7 +55,11 @@
 * Helpers
   * [VSCP Event Explorer](http://vscp.org/helpers/vscp-event-explorer/)
   * [VSCP Filter Builder](https://vscp.org/helpers/vscp-filter-builder/)
+  * [Measurement units](http://vscp.org/helpers/vscp-unit/vscp-measurement-helper.html)
   * [Downloadable Event data](http://vscp.org/events/)
+
+* [Whole manual (print)](print.md)
+* [Manual as PDF](https://github.com/grodansparadis/vscp-doc-spec/releases/download/docs-latest/vscp-doc-spec.pdf)
     
 * Level I events
  * [Description](./level_i_events.md)
@@ -170,5 +174,3 @@
  * [CLASS2.VSCPD = 65535 (0xffff)](./class2.vscpd.md)
     
  
-* [Whole manual (print)](print.md)
-* [Manual as PDF](https://github.com/grodansparadis/vscp-doc-spec/releases/download/docs-latest/vscp-doc-spec.pdf)
