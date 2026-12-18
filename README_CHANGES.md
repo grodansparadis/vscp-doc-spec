@@ -7,6 +7,7 @@ is tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+- Class pages: CLASS1.ENERGY_STATUS (108: Type=1 Energy price, Type=2 Energy prices published) and CLASS2.LEVEL1.ENERGY_STATUS (620), from vscp-classes
 - New page "Level I and Level II nodes": how the two kinds of nodes differ (addressing, event size, register space and register events, interfaces and their GUIDs, and how a client tells them apart).
 
 ## v1.25.1 - 2026-12-01
