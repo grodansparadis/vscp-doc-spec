@@ -3,6 +3,8 @@
 
 ![VSCP logo](./images/logo_100.png)
 
+**Documentation:** <https://grodansparadis.github.io/vscp-doc-spec/>
+
 **Specification version:** ${/var/document-version} - ${/var/creation-time}
 [HISTORY](./README_CHANGES.md)
 
