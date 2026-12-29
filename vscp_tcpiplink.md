@@ -754,7 +754,9 @@ List the interfaces on the device (if any).
 
 Also low end devices that implement the vscp tcp/ip link protocol should implement this command. Typical for a devicve of this type is to have only one interface the device itself. Such a device list the full GUID of the device as the device as interface.
 
+A node that implements only a single interface should still list that interface with its corresponding type, GUID, and real name.
 
+A node that implements multiple interfaces should list each interface separately with its corresponding type, GUID, and real name. Typically the first GUID corresponds to the primary interface of the device. Typically the other interfaces are based on the main node GUID using byte 12,13,14,15 for as interface identifier. 
 
 ## LIST :id=tcpip-interface-list (deprecated)
 
