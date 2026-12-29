@@ -413,6 +413,8 @@ A simple ws1 interface connection example is [here](https://github.com/grodanspa
 #### Python :id=ws1-examples-python
 Code that issue some commands, send an event and waiting for incoming events is [here](https://github.com/grodansparadis/vscpl2drv-websocksrv/blob/main/test/test_ws1.py)
 
+The [pyvscpws1](https://grodansparadis.github.io/pyvscpws1/) library (`pip install pyvscpws1`) is a complete ws1 client: login, all commands, and sending and receiving events.
+
 #### node.js :id=ws1-examples-nodejs
 Code that issue some commands, send an event and waiting for incoming events is [here](https://github.com/grodansparadis/vscpl2drv-websocksrv/blob/main/test/test_ws1.js)
 
@@ -782,6 +784,8 @@ A simple ws2 interface connection example is [here](https://github.com/grodanspa
 
 #### Python :id=ws2-examples-python
 Code that issue some commands, send an event and waiting for incoming events is [here](https://github.com/grodansparadis/vscpl2drv-websocksrv/blob/main/test/test_ws2.py)
+
+The [pyvscpws2](https://grodansparadis.github.io/pyvscpws2/) library (`pip install pyvscpws2`) is a complete ws2 client: login, all commands, and sending and receiving events.
 
 #### node.js :id=ws2-examples-nodejs
 Code that issue some commands, send an event and waiting for incoming events is [here](https://github.com/grodansparadis/vscpl2drv-websocksrv/blob/main/test/test_ws2.js)

@@ -7,6 +7,7 @@ is tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+- VSCP over UDP, VSCP over multicast and the websocket page link the Python client libraries pyvscpudp, pyvscpmulticast, pyvscpws1 and pyvscpws2
 - Docs: link to the documentation at the top of the README
 - Class pages: CLASS1.ENERGY_STATUS (108: Type=1 Energy price, Type=2 Energy prices published) and CLASS2.LEVEL1.ENERGY_STATUS (620), from vscp-classes
 - New page "Level I and Level II nodes": how the two kinds of nodes differ (addressing, event size, register space and register events, interfaces and their GUIDs, and how a client tells them apart).

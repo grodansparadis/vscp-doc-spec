@@ -57,5 +57,9 @@ Announcements is an important part of the traffic on the multicast channel.  The
 
 It's up to the implementer to decide what events should be available on a multicast channel by setting the receive/transmit filters/masks for the channel. Several channels can be set up on different ports forming different subnets. Normally just a filtered number of events is transmitted. A typical example of such a segment is a group of nodes on Ethernet.
 
+## Client libraries
+
+* Python: [pyvscpmulticast](https://grodansparadis.github.io/pyvscpmulticast/) (`pip install pyvscpmulticast`) joins a group and sends and receives events, plain, AES encrypted or HMAC authenticated.
+
 [filename](./bottom_copyright.md ':include')
 
